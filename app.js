@@ -2341,11 +2341,11 @@ function initProjectsGrid() {
   filterBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
       filterBtns.forEach(b => {
-        b.classList.remove('active', 'bg-[#0E0E10]', 'border-[#0E0E10]', 'text-white', 'font-semibold');
-        b.classList.add('bg-white', 'border-[#D8D8D4]', 'text-[#5A5A60]');
+        b.classList.remove('active', 'bg-[#0E0E10]', 'border-[#0E0E10]', 'text-white', 'hover:text-white', 'font-semibold');
+        b.classList.add('bg-white', 'border-[#D8D8D4]', 'text-[#5A5A60]', 'hover:text-[#0E0E10]');
       });
-      btn.classList.add('active', 'bg-[#0E0E10]', 'border-[#0E0E10]', 'text-white', 'font-semibold');
-      btn.classList.remove('bg-white', 'border-[#D8D8D4]', 'text-[#5A5A60]');
+      btn.classList.add('active', 'bg-[#0E0E10]', 'border-[#0E0E10]', 'text-white', 'hover:text-white', 'font-semibold');
+      btn.classList.remove('bg-white', 'border-[#D8D8D4]', 'text-[#5A5A60]', 'hover:text-[#0E0E10]');
 
       renderProjects(btn.dataset.filter);
     });
@@ -2377,7 +2377,7 @@ function renderProjects(filter) {
     const shortLead = (p.highlights && p.highlights[0]) ? p.highlights[0] : p.description;
 
     card.innerHTML = `
-      <div class="card-media relative overflow-hidden bg-[#0B0B0D] ${featured ? 'lg:w-[58%] aspect-[16/10] lg:aspect-auto lg:min-h-[430px]' : 'aspect-[16/10]'}">
+      <div class="card-media relative overflow-hidden bg-[#0B0B0D] ${featured ? 'lg:w-[58%] aspect-video lg:aspect-auto lg:min-h-[430px]' : 'aspect-video'}">
         <img src="${p.thumbnail}" alt="${p.title}"
           class="absolute inset-0 w-full h-full ${contain ? 'object-contain p-10 md:p-16' : 'object-cover'}"
           onerror="this.onerror=null; this.style.display='none';">
@@ -2408,9 +2408,16 @@ function initProjectModal() {
   const closeBtn = document.getElementById('modal-close-btn');
 
   if (closeBtn && modal) {
-    closeBtn.addEventListener('click', () => modal.classList.add('hidden'));
+    const closeModal = () => {
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    };
+    closeBtn.addEventListener('click', closeModal);
     modal.addEventListener('click', (e) => {
-      if (e.target === modal) modal.classList.add('hidden');
+      if (e.target === modal) closeModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !modal.classList.contains('hidden')) closeModal();
     });
   }
 
@@ -2419,11 +2426,11 @@ function initProjectModal() {
   viewTabBtns.forEach((btn) => {
     btn.addEventListener('click', () => {
       viewTabBtns.forEach(b => {
-        b.classList.remove('active', 'bg-showroom-gold', 'text-black', 'font-semibold');
-        b.classList.add('text-slate-300');
+        b.classList.remove('active', 'bg-showroom-gold', 'text-black', 'hover:text-black', 'font-semibold');
+        b.classList.add('text-slate-300', 'hover:text-white');
       });
-      btn.classList.add('active', 'bg-showroom-gold', 'text-black', 'font-semibold');
-      btn.classList.remove('text-slate-300');
+      btn.classList.add('active', 'bg-showroom-gold', 'text-black', 'hover:text-black', 'font-semibold');
+      btn.classList.remove('text-slate-300', 'hover:text-white');
 
       activeModalView = btn.dataset.view;
       updateModalMediaView();
@@ -2456,11 +2463,11 @@ function openProjectModal(project) {
     b.textContent = (custom && custom.tab) || b.dataset.defaultLabel;
     b.classList.toggle('hidden', !!project.viewTabs && !custom);
     if (v === 'hero') {
-      b.classList.add('active', 'bg-showroom-gold', 'text-black', 'font-semibold');
-      b.classList.remove('text-slate-300');
+      b.classList.add('active', 'bg-showroom-gold', 'text-black', 'hover:text-black', 'font-semibold');
+      b.classList.remove('text-slate-300', 'hover:text-white');
     } else {
-      b.classList.remove('active', 'bg-showroom-gold', 'text-black', 'font-semibold');
-      b.classList.add('text-slate-300');
+      b.classList.remove('active', 'bg-showroom-gold', 'text-black', 'hover:text-black', 'font-semibold');
+      b.classList.add('text-slate-300', 'hover:text-white');
     }
   });
 
