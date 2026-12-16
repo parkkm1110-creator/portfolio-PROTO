@@ -32,15 +32,15 @@ const PORTFOLIO_DATA = {
       thumbnailFit: "contain",
       viewTabs: {
         hero: { tab: "① Key Art", src: "assets/icons/nightro_logo_white.png", title: "NIGHTRO Key Art & Logo", desc: "최신 단색 플랫 공식 로고" },
-        wireframe: { tab: "② Race HUD", src: "assets/screenshots/ingame_tutorial_xr500.jpg", title: "In-Game Race HUD & Burnout", desc: "최신 드래그 트랙 · 2대 동시 타이어 예열(BURNOUT) 및 GREE WebView 레이스 HUD" },
-        texture: { tab: "③ Garage UI", src: "assets/screenshots/ingame_gree_garage.jpg", title: "In-Game GREE Garage UI", desc: "최신 차고 스튜디오 · 보유 차량 10대 · 제원 카드 · 싱글/스토리 모드 인터페이스" },
-        detail: { tab: "④ Paint Kit", src: "assets/screenshots/ingame_paintkit_lab.jpg", title: "In-Game Paint Kit (Spada R 4-Color Split)", desc: "Veloce Spada R 실시간 메탈릭·Flop 카멜레온 4색 도색 비교" }
+        wireframe: { tab: "② Race HUD", src: "assets/screenshots/ingame_tutorial_xr500.jpg?v=20261216", title: "In-Game Race HUD & Burnout", desc: "최신 드래그 트랙 · 2대 동시 타이어 예열(BURNOUT) 및 GREE WebView 레이스 HUD" },
+        texture: { tab: "③ Garage UI", src: "assets/screenshots/ingame_gree_garage.jpg?v=20261216", title: "In-Game GREE Garage UI", desc: "최신 차고 스튜디오 · 보유 차량 10대 · 제원 카드 · 싱글/스토리 모드 인터페이스" },
+        detail: { tab: "④ Paint Kit", src: "assets/screenshots/ingame_paintkit_lab.jpg?v=20261216", title: "In-Game Paint Kit (Spada R 4-Color Split)", desc: "Veloce Spada R 실시간 메탈릭·Flop 카멜레온 4색 도색 비교" }
       },
       gallery: [
         "assets/icons/nightro_logo_white.png",
-        "assets/screenshots/ingame_tutorial_xr500.jpg",
-        "assets/screenshots/ingame_gree_garage.jpg",
-        "assets/screenshots/ingame_paintkit_lab.jpg"
+        "assets/screenshots/ingame_tutorial_xr500.jpg?v=20261216",
+        "assets/screenshots/ingame_gree_garage.jpg?v=20261216",
+        "assets/screenshots/ingame_paintkit_lab.jpg?v=20261216"
       ],
       description: "신호등 발진 리액션, 패들 시프트 변속, NOS 분사, 그리고 AI 드라이버 캠페인 및 랜덤 싱글플레이까지 드래그 레이싱 핵심 루프를 1인 풀사이클로 구현한 실시간 1:1 드래그 레이싱 타이틀 'NIGHTRO'. CSR Racing 시리즈의 비주얼 감성과 물리 구조를 벤치마킹해 종방향 차량 동역학, 타이어 슬립/접지력 시뮬레이션, GREE WebView 기반 레이스 HUD를 통합하고 WebGL BETA V1 브라우저 즉시 실행 환경으로 배포했습니다. (베타 빌드 특성상 일부 환경에서 불안정할 수 있으며, 모바일 Galaxy S23 FE / Exynos 2200 · RAM 8GB 급에서 플레이 검증 완료)",
       highlights: [
@@ -95,16 +95,16 @@ const PORTFOLIO_DATA = {
       title: "Unity Flop Paint Lab & 실시간 2-Tone 커스텀 셰이더 R&D (인게임 베타 탑재됨)",
       category: "ai-tech",
       categoryName: "실시간 셰이더 R&D",
-      thumbnail: "assets/screenshots/ingame_paintkit_lab.jpg",
+      thumbnail: "assets/screenshots/ingame_paintkit_lab.jpg?v=20261216",
       viewTabs: {
-        hero: { tab: "① Spada R (Flop)", src: "assets/screenshots/ingame_paintkit_lab.jpg", title: "Veloce Spada R — 4-Color Metallic & Flop Split", desc: "Chameleon Violet-Teal · Crimson Red · Lemon Yellow · Geneva White 실시간 도색 비교" },
-        wireframe: { tab: "② Trident GS (KR)", src: "assets/screenshots/ingame_paintkit_trident.jpg", title: "Radian Trident GS (Kia Stinger GT) — 4-Color Pearl Split", desc: "HiChroma Red · Deep Chroma Blue · Snow White Pearl · Aurora Black Pearl 실시간 도색 비교" },
-        texture: { tab: "③ XR500 (2-Tone)", src: "assets/screenshots/ingame_paintkit_mustang.jpg", title: "Flint Stallion XR500 — 2-Tone Factory Stripes Split", desc: "Grabber Blue · Race Red · Black-Red · Oxford White 팩토리 스트라이프 실시간 도색 비교" }
+        hero: { tab: "① Spada R (Flop)", src: "assets/screenshots/ingame_paintkit_lab.jpg?v=20261216", title: "Veloce Spada R — 4-Color Metallic & Flop Split", desc: "Chameleon Violet-Teal · Crimson Red · Lemon Yellow · Geneva White 실시간 도색 비교" },
+        wireframe: { tab: "② Trident GS (KR)", src: "assets/screenshots/ingame_paintkit_trident.jpg?v=20261216", title: "Radian Trident GS (Kia Stinger GT) — 4-Color Pearl Split", desc: "HiChroma Red · Deep Chroma Blue · Snow White Pearl · Aurora Black Pearl 실시간 도색 비교" },
+        texture: { tab: "③ XR500 (2-Tone)", src: "assets/screenshots/ingame_paintkit_mustang.jpg?v=20261216", title: "Flint Stallion XR500 — 2-Tone Factory Stripes Split", desc: "Grabber Blue · Race Red · Black-Red · Oxford White 팩토리 스트라이프 실시간 도색 비교" }
       },
       gallery: [
-        "assets/screenshots/ingame_paintkit_lab.jpg",
-        "assets/screenshots/ingame_paintkit_trident.jpg",
-        "assets/screenshots/ingame_paintkit_mustang.jpg"
+        "assets/screenshots/ingame_paintkit_lab.jpg?v=20261216",
+        "assets/screenshots/ingame_paintkit_trident.jpg?v=20261216",
+        "assets/screenshots/ingame_paintkit_mustang.jpg?v=20261216"
       ],
       description: "레이싱 게임의 핵심 인터랙션인 실시간 차량 커스텀 도색을 위한 커스텀 셰이더 및 인게임 차고 도색 시스템. Veloce Spada R의 카멜레온 펄(Flop) 도색부터 Radian Trident GS(기아 스팅어 GT) 펄·메탈릭 컬러, Flint Stallion XR500의 2-Tone 팩토리 스트라이프까지 인게임 차고에서 실시간으로 미리보고 적용할 수 있도록 구축했습니다. 3-Channel Packed 2K Region Mask(R:외판, G:데칼, B:엠블럼)와 관측 각도 의존형 프레넬 Flop Tint 및 Substance Painter 디테일 보존 곱연산을 결합해 슈퍼카 도색의 깊이감을 실시간 렌더링합니다.",
       highlights: [
@@ -126,16 +126,16 @@ const PORTFOLIO_DATA = {
       title: "GREE WebView 기반 인게임 레이스 HUD & 인터랙티브 튜토리얼 UI (인게임 베타 탑재됨)",
       category: "ai-tech",
       categoryName: "인게임 UI / UX 시스템",
-      thumbnail: "assets/screenshots/ingame_tutorial_xr500.jpg",
+      thumbnail: "assets/screenshots/ingame_tutorial_xr500.jpg?v=20261216",
       viewTabs: {
-        hero: { tab: "① Race HUD", src: "assets/screenshots/ingame_tutorial_xr500.jpg", title: "In-Game Race HUD & Burnout", desc: "최신 드래그 트랙 · 2대 동시 타이어 예열(BURNOUT) · 타코미터 & 가속 페달 HUD" },
-        wireframe: { tab: "② Garage (XR500)", src: "assets/screenshots/ingame_gree_garage.jpg", title: "GREE WebView Garage UI (Stallion XR500)", desc: "최신 차고 스튜디오 · 10종 보유 차량 · 제원 패널 · 싱글/스토리 모드 인터페이스" },
-        texture: { tab: "③ Garage (Trident GS)", src: "assets/screenshots/ingame_gree_garage_trident.jpg", title: "GREE WebView Garage UI (Radian Trident GS)", desc: "기아 스팅어 GT 기반 Radian Trident GS · 3.3L V6 트윈터보 제원 및 차고 UI" }
+        hero: { tab: "① Race HUD", src: "assets/screenshots/ingame_tutorial_xr500.jpg?v=20261216", title: "In-Game Race HUD & Burnout", desc: "최신 드래그 트랙 · 2대 동시 타이어 예열(BURNOUT) · 타코미터 & 가속 페달 HUD" },
+        wireframe: { tab: "② Garage (XR500)", src: "assets/screenshots/ingame_gree_garage.jpg?v=20261216", title: "GREE WebView Garage UI (Stallion XR500)", desc: "최신 차고 스튜디오 · 10종 보유 차량 · 제원 패널 · 싱글/스토리 모드 인터페이스" },
+        texture: { tab: "③ Garage (Trident GS)", src: "assets/screenshots/ingame_gree_garage_trident.jpg?v=20261216", title: "GREE WebView Garage UI (Radian Trident GS)", desc: "기아 스팅어 GT 기반 Radian Trident GS · 3.3L V6 트윈터보 제원 및 차고 UI" }
       },
       gallery: [
-        "assets/screenshots/ingame_tutorial_xr500.jpg",
-        "assets/screenshots/ingame_gree_garage.jpg",
-        "assets/screenshots/ingame_gree_garage_trident.jpg"
+        "assets/screenshots/ingame_tutorial_xr500.jpg?v=20261216",
+        "assets/screenshots/ingame_gree_garage.jpg?v=20261216",
+        "assets/screenshots/ingame_gree_garage_trident.jpg?v=20261216"
       ],
       description: "Unity 6 uGUI의 드로우콜과 렌더 부하를 줄이고 벡터 기반의 선명도를 확보하기 위해, GREE WebView와 HTML5/CSS/SVG를 연동한 하이브리드 인게임 레이스 인터페이스 시스템. 사막 트랙 인게임 3D 뷰포트 위에 실시간 아날로그 타코미터(RPM/속도/기어 단수), 발진 가속 페달 인터페이스, 1/4 마일 레이스 대진 스트립, 그리고 초보자를 위한 단계별 드라이빙 스쿨(Driving School) 튜토리얼 모달을 반응형 웹 기술로 오버레이하고, Unity C# 물리 엔진과 초당 60회 양방향 RPC로 실시간 동기화했습니다.",
       highlights: [
